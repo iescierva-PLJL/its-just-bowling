@@ -6,4 +6,3 @@ Versión de Unity del equipo: 6000.6.0f1
 | Paco | Diseñador y Artista | Admin | Creó la organización y cuida los ajustes |
 | Joaquín | Programador y Tester | Write | Sube sus sprites en ramas y PR |
 | rubenvera3-murciaeduca | Profesor | Read | Solo mira el trabajo, no lo cambia |
-|---|---|---|---|
