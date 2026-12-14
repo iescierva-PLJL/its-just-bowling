@@ -1,5 +1,6 @@
 # Equipo IESCierva-PLJL · It's Just Bowling
 Acuerdo de trabajo (R1): [https://docs.google.com/document/d/1Q4umAcci1iSVDEJ4Qk2yzrTE2dq5nUXVX2CIhu1lZ3c](https://docs.google.com/document/d/1Q4umAcci1iSVDEJ4Qk2yzrTE2dq5nUXVX2CIhu1lZ3c)
+
 Versión de Unity del equipo: 6000.6.0f1
 | Persona | Perfil principal | Permiso | Por qué |
 |---|---|---|---|
